@@ -1,0 +1,93 @@
+/* HEADER */
+.header {
+  background: black;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  align-items: center;
+}
+
+.header nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.header nav a:hover {
+  color: orange;
+}
+
+/* MAIN LAYOUT */
+.main-container {
+  display: flex;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 70px;
+  background: #111;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.sidebar i {
+  color: white;
+  font-size: 22px;
+  margin: 20px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar i:hover {
+  color: orange;
+  transform: scale(1.2);
+}
+
+/* CONTENT */
+.content {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  width: 250px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  transition: 0.4s;
+}
+
+.card img:hover {
+  transform: scale(1.1);
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 8px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  background: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
